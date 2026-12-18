@@ -2,10 +2,10 @@
   "version": 2,
   "data": {
     "atuin": {
-      "version": "18.28.0",
-      "gitref": "refs/tags/v18.28.0",
-      "url": "https://github.com/atuinsh/atuin/releases/tag/v18.28.0",
-      "creation_time": "2026-12-12T01:30:03Z"
+      "version": "18.29.0",
+      "gitref": "refs/tags/v18.29.0",
+      "url": "https://github.com/atuinsh/atuin/releases/tag/v18.29.0",
+      "creation_time": "2026-12-18T04:05:18Z"
     },
     "hiddify": {
       "version": "5.9.15",
