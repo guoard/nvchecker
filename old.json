@@ -8,10 +8,10 @@
       "creation_time": "2026-12-31T06:21:25Z"
     },
     "hiddify": {
-      "version": "6.4.0",
-      "gitref": "refs/tags/v6.4.0",
-      "url": "https://github.com/hiddify/hiddify-app/releases/tag/v6.4.0",
-      "creation_time": "2026-12-31T23:39:21Z"
+      "version": "6.5.0",
+      "gitref": "refs/tags/v6.5.0",
+      "url": "https://github.com/hiddify/hiddify-app/releases/tag/v6.5.0",
+      "creation_time": "2027-01-02T00:17:35Z"
     }
   }
 }
